@@ -43,7 +43,7 @@ export function checkAvailability(input: CheckInput, data: CampusData): CheckRes
 
   // AC2 – maximum booking length
   if (end - start > MAX_BOOKING_MINUTES) {
-    reasons.push(`Bookings cannot exceed ${MAX_BOOKING_MINUTES} minutes.`);
+    reasons.push(`Duration ${end - start} minutes is too long. The maximum is ${MAX_BOOKING_MINUTES} minutes (2 hours).`);
   }
 
   // AC3 – room exists and is not blocked
