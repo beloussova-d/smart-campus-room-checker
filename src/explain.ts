@@ -34,7 +34,7 @@ export function validateExplainInput(input: ExplainInput): string | null {
     return 'An end time is required to write an explanation.';
   }
   if (roomName.length > MAX_FIELD_LENGTH || startTime.length > MAX_FIELD_LENGTH || endTime.length > MAX_FIELD_LENGTH) {
-    return 'Explanation request fields are too long.';
+    return 'Explanation request fields are over max duration.';
   }
   return null;
 }
